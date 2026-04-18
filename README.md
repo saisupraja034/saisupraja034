@@ -1,12 +1,12 @@
 # 👋 Hi, I'm Sai Supraja Patil
 
-🎯 **Aspiring Software Engineer | Java Developer Intern**  
+🎯 **Aspiring Data analyst | Java Developer Intern**  
 💻 Passionate about building real-world applications using Core Java and Object-Oriented Programming.
 
 ---
 
 ## 🛠️ Technical Skills
-- **Languages:** Java, Python (Basics)
+- **Languages:** Java, Python
 - **Core Java:** OOP, Collections (ArrayList, HashSet, Map), Exception Handling, Loops
 - **Tools:** GitHub, VS Code, IntelliJ IDEA, Springboard by Infosys
 - **Version Control:** Git & GitHub
